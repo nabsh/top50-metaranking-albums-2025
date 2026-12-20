@@ -1,2 +1,3 @@
-# top50-metaranking-albums-2025
-Top 50 music albums 2025
+# Déménagé
+
+Ce classement est maintenant ici : https://nabsh.github.io/mixture/2025/
